@@ -27,7 +27,7 @@ This repository documents my exploration of **quantum computing** using the **Qi
 
 The objective of this repository is to build a practical understanding of quantum programming while experimenting with modern quantum hardware and software tools.
 
-> 📝 **Write-up:** I wrote about what I learned from these runs in [From EEE to Qubits](https://www.linkedin.com/pulse/from-eee-qubits-what-i-learned-running-my-first-ibm-quantum-rahman-jjbhc) (LinkedIn article).
+> 📝 **Write-up:** I wrote about what I learned from these runs in [From EEE to qubits: what I learned running my first experiments on IBM quantum hardware](https://www.linkedin.com/pulse/from-eee-qubits-what-i-learned-running-my-first-ibm-quantum-rahman-jjbhc) (LinkedIn article).
 
 ---
 
@@ -169,7 +169,7 @@ Department of Electrical and Electronic Engineering (EEE)
 
 Jashore University of Science and Technology (JUST)
 
-[Website](https://woliar634.github.io/) · [LinkedIn](https://www.linkedin.com/in/woliar-rahman634/) · [ORCID](https://orcid.org/0009-0009-6420-1219) · [Article: From EEE to Qubits](https://www.linkedin.com/pulse/from-eee-qubits-what-i-learned-running-my-first-ibm-quantum-rahman-jjbhc)
+[Website](https://woliar634.github.io/) · [LinkedIn](https://www.linkedin.com/in/woliar-rahman634/) · [ORCID](https://orcid.org/0009-0009-6420-1219) · [Article: From EEE to qubits](https://www.linkedin.com/pulse/from-eee-qubits-what-i-learned-running-my-first-ibm-quantum-rahman-jjbhc)
 
 **Research Interests**
 
