@@ -2,3 +2,5 @@ qiskit
 qiskit-ibm-runtime
 matplotlib
 numpy
+qiskit-aer
+pylatexenc
